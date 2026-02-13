@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can My Old PC Run It?</title>
+<meta name="description" content="Check if your old gaming PC can run modern games in 2026. FPS estimates and upgrade suggestions.">
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #111;
+    color: #fff;
+}
+header {
+    background: #1e1e1e;
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+}
+.search-box {
+    text-align: center;
+    margin: 30px 0;
+}
+input {
+    padding: 12px;
+    width: 60%;
+    max-width: 400px;
+    border-radius: 5px;
+    border: none;
+}
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #00ff88;
+    cursor: pointer;
+    font-weight: bold;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+.article {
+    background: #1c1c1c;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+a {
+    color: #00ff88;
+    text-decoration: none;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e1e1e;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Can My Old PC Run It?</h1>
+    <p>FPS Estimates & Budget Upgrade Advice (2026)</p>
+</header>
+
+<div class="search-box">
+    <input type="text" id="gpuInput" placeholder="Enter your GPU (e.g., GTX 660)">
+    <button onclick="searchGPU()">Check</button>
+</div>
+
+<div class="container" id="results">
+
+<div class="article">
+    <h2>Can GTX 660 Run Overwatch?</h2>
+    <p><strong>720p Low:</strong> 60 FPS</p>
+    <p><strong>1080p Low:</strong> 40–50 FPS</p>
+    <p>Playable on low settings. Big team fights may cause drops.</p>
+    <p>Upgrade suggestion: <a href="#">Best GPU under €120</a></p>
+</div>
+
+<div class="article">
+    <h2>Best GPU Upgrade for i5-4460</h2>
+    <p>Recommended: GTX 1660 Super or RX 5600 XT.</p>
+    <p>Balanced upgrade without heavy bottleneck.</p>
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 CanMyOldPCRunIt.com</p>
+</footer>
+
+<script>
+function searchGPU() {
+    let input = document.getElementById("gpuInput").value.toLowerCase();
+    let results = document.getElementById("results");
+
+    if (input.includes("660")) {
+        results.innerHTML = `
+        <div class="article">
+            <h2>GTX 660 Performance</h2>
+            <p><strong>Overwatch:</strong> 40–60 FPS Low</p>
+            <p><strong>Fortnite:</strong> 35–50 FPS Low</p>
+            <p><strong>GTA V:</strong> 45 FPS Medium</p>
+            <p>Upgrade recommendation: GTX 1060 or RX 580</p>
+        </div>
+        `;
+    } else {
+        results.innerHTML = `
+        <div class="article">
+            <h2>No Data Yet</h2>
+            <p>We're adding more GPUs soon.</p>
+        </div>
+        `;
+    }
+}
+</script>
+
+</body>
+</html>
